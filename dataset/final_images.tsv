@@ -1,0 +1,541 @@
+concept	uniqueID	study_category	image
+refrigerator	refrigerator	home_appliances	home_appliances/refrigerator/refrigerator_01b.jpg
+refrigerator	refrigerator	home_appliances	home_appliances/refrigerator/refrigerator_05s.jpg
+refrigerator	refrigerator	home_appliances	home_appliances/refrigerator/refrigerator_06s.jpg
+refrigerator	refrigerator	home_appliances	home_appliances/refrigerator/refrigerator_07s.jpg
+refrigerator	refrigerator	home_appliances	home_appliances/refrigerator/refrigerator_09s.jpg
+refrigerator	refrigerator	home_appliances	home_appliances/refrigerator/refrigerator_12s.jpg
+microwave	microwave	home_appliances	home_appliances/microwave/microwave_02s.jpg
+microwave	microwave	home_appliances	home_appliances/microwave/microwave_04s.jpg
+microwave	microwave	home_appliances	home_appliances/microwave/microwave_05s.jpg
+microwave	microwave	home_appliances	home_appliances/microwave/microwave_06s.jpg
+microwave	microwave	home_appliances	home_appliances/microwave/microwave_11s.jpg
+microwave	microwave	home_appliances	home_appliances/microwave/microwave_12s.jpg
+oven	oven	home_appliances	home_appliances/oven/oven_02s.jpg
+oven	oven	home_appliances	home_appliances/oven/oven_07s.jpg
+oven	oven	home_appliances	home_appliances/oven/oven_09s.jpg
+oven	oven	home_appliances	home_appliances/oven/oven_10s.jpg
+oven	oven	home_appliances	home_appliances/oven/oven_12s.jpg
+oven	oven	home_appliances	home_appliances/oven/oven_14s.jpg
+dishwasher	dishwasher	home_appliances	home_appliances/dishwasher/dishwasher_02s.jpg
+dishwasher	dishwasher	home_appliances	home_appliances/dishwasher/dishwasher_03s.jpg
+dishwasher	dishwasher	home_appliances	home_appliances/dishwasher/dishwasher_05s.jpg
+dishwasher	dishwasher	home_appliances	home_appliances/dishwasher/dishwasher_06s.jpg
+dishwasher	dishwasher	home_appliances	home_appliances/dishwasher/dishwasher_07s.jpg
+dishwasher	dishwasher	home_appliances	home_appliances/dishwasher/dishwasher_09s.jpg
+toaster	toaster	home_appliances	home_appliances/toaster/toaster_01b.jpg
+toaster	toaster	home_appliances	home_appliances/toaster/toaster_06s.jpg
+toaster	toaster	home_appliances	home_appliances/toaster/toaster_07s.jpg
+toaster	toaster	home_appliances	home_appliances/toaster/toaster_08s.jpg
+toaster	toaster	home_appliances	home_appliances/toaster/toaster_10s.jpg
+toaster	toaster	home_appliances	home_appliances/toaster/toaster_14n.jpg
+washing machine	washing_machine	home_appliances	home_appliances/washing_machine/washing_machine_02s.jpg
+washing machine	washing_machine	home_appliances	home_appliances/washing_machine/washing_machine_05s.jpg
+washing machine	washing_machine	home_appliances	home_appliances/washing_machine/washing_machine_06s.jpg
+washing machine	washing_machine	home_appliances	home_appliances/washing_machine/washing_machine_08s.jpg
+washing machine	washing_machine	home_appliances	home_appliances/washing_machine/washing_machine_09s.jpg
+washing machine	washing_machine	home_appliances	home_appliances/washing_machine/washing_machine_12s.jpg
+coffeemaker	coffeemaker	home_appliances	home_appliances/coffeemaker/coffeemaker_03s.jpg
+coffeemaker	coffeemaker	home_appliances	home_appliances/coffeemaker/coffeemaker_04s.jpg
+coffeemaker	coffeemaker	home_appliances	home_appliances/coffeemaker/coffeemaker_05s.jpg
+coffeemaker	coffeemaker	home_appliances	home_appliances/coffeemaker/coffeemaker_07s.jpg
+coffeemaker	coffeemaker	home_appliances	home_appliances/coffeemaker/coffeemaker_12s.jpg
+coffeemaker	coffeemaker	home_appliances	home_appliances/coffeemaker/coffeemaker_13s.jpg
+freezer	freezer	home_appliances	home_appliances/freezer/freezer_02s.jpg
+freezer	freezer	home_appliances	home_appliances/freezer/freezer_03s.jpg
+freezer	freezer	home_appliances	home_appliances/freezer/freezer_05s.jpg
+freezer	freezer	home_appliances	home_appliances/freezer/freezer_08s.jpg
+freezer	freezer	home_appliances	home_appliances/freezer/freezer_10s.jpg
+freezer	freezer	home_appliances	home_appliances/freezer/freezer_11s.jpg
+toaster oven	toaster_oven	home_appliances	home_appliances/toaster_oven/toaster_oven_01b.jpg
+toaster oven	toaster_oven	home_appliances	home_appliances/toaster_oven/toaster_oven_02s.jpg
+toaster oven	toaster_oven	home_appliances	home_appliances/toaster_oven/toaster_oven_03s.jpg
+toaster oven	toaster_oven	home_appliances	home_appliances/toaster_oven/toaster_oven_04s.jpg
+toaster oven	toaster_oven	home_appliances	home_appliances/toaster_oven/toaster_oven_05s.jpg
+toaster oven	toaster_oven	home_appliances	home_appliances/toaster_oven/toaster_oven_09s.jpg
+blender	blender	home_appliances	home_appliances/blender/blender_01b.jpg
+blender	blender	home_appliances	home_appliances/blender/blender_06s.jpg
+blender	blender	home_appliances	home_appliances/blender/blender_07s.jpg
+blender	blender	home_appliances	home_appliances/blender/blender_11s.jpg
+blender	blender	home_appliances	home_appliances/blender/blender_13s.jpg
+blender	blender	home_appliances	home_appliances/blender/blender_14s.jpg
+dryer	dryer	home_appliances	home_appliances/dryer/dryer_02s.jpg
+dryer	dryer	home_appliances	home_appliances/dryer/dryer_03s.jpg
+dryer	dryer	home_appliances	home_appliances/dryer/dryer_06s.jpg
+dryer	dryer	home_appliances	home_appliances/dryer/dryer_07s.jpg
+dryer	dryer	home_appliances	home_appliances/dryer/dryer_08s.jpg
+dryer	dryer	home_appliances	home_appliances/dryer/dryer_09s.jpg
+air conditioner	air_conditioner	home_appliances	home_appliances/air_conditioner/air_conditioner_02s.jpg
+air conditioner	air_conditioner	home_appliances	home_appliances/air_conditioner/air_conditioner_03s.jpg
+air conditioner	air_conditioner	home_appliances	home_appliances/air_conditioner/air_conditioner_07s.jpg
+air conditioner	air_conditioner	home_appliances	home_appliances/air_conditioner/air_conditioner_09s.jpg
+air conditioner	air_conditioner	home_appliances	home_appliances/air_conditioner/air_conditioner_10s.jpg
+air conditioner	air_conditioner	home_appliances	home_appliances/air_conditioner/air_conditioner_12s.jpg
+iron	iron	home_appliances	home_appliances/iron/iron_02s.jpg
+iron	iron	home_appliances	home_appliances/iron/iron_07s.jpg
+iron	iron	home_appliances	home_appliances/iron/iron_13s.jpg
+iron	iron	home_appliances	home_appliances/iron/iron_14s.jpg
+iron	iron	home_appliances	home_appliances/iron/iron_16s.jpg
+iron	iron	home_appliances	home_appliances/iron/iron_17s.jpg
+food processor	food_processor	home_appliances	home_appliances/food_processor/food_processor_01b.jpg
+food processor	food_processor	home_appliances	home_appliances/food_processor/food_processor_02s.jpg
+food processor	food_processor	home_appliances	home_appliances/food_processor/food_processor_05s.jpg
+food processor	food_processor	home_appliances	home_appliances/food_processor/food_processor_08s.jpg
+food processor	food_processor	home_appliances	home_appliances/food_processor/food_processor_09s.jpg
+food processor	food_processor	home_appliances	home_appliances/food_processor/food_processor_13s.jpg
+waffle iron	waffle_iron	home_appliances	home_appliances/waffle_iron/waffle_iron_01b.jpg
+waffle iron	waffle_iron	home_appliances	home_appliances/waffle_iron/waffle_iron_03s.jpg
+waffle iron	waffle_iron	home_appliances	home_appliances/waffle_iron/waffle_iron_08s.jpg
+waffle iron	waffle_iron	home_appliances	home_appliances/waffle_iron/waffle_iron_10s.jpg
+waffle iron	waffle_iron	home_appliances	home_appliances/waffle_iron/waffle_iron_11s.jpg
+waffle iron	waffle_iron	home_appliances	home_appliances/waffle_iron/waffle_iron_14s.jpg
+knife	knife	kitchen_tools	kitchen_tools/knife/knife_02s.jpg
+knife	knife	kitchen_tools	kitchen_tools/knife/knife_03s.jpg
+knife	knife	kitchen_tools	kitchen_tools/knife/knife_08s.jpg
+knife	knife	kitchen_tools	kitchen_tools/knife/knife_09s.jpg
+knife	knife	kitchen_tools	kitchen_tools/knife/knife_13s.jpg
+knife	knife	kitchen_tools	kitchen_tools/knife/knife_14s.jpg
+spatula	spatula	kitchen_tools	kitchen_tools/spatula/spatula_05s.jpg
+spatula	spatula	kitchen_tools	kitchen_tools/spatula/spatula_07s.jpg
+spatula	spatula	kitchen_tools	kitchen_tools/spatula/spatula_09s.jpg
+spatula	spatula	kitchen_tools	kitchen_tools/spatula/spatula_10s.jpg
+spatula	spatula	kitchen_tools	kitchen_tools/spatula/spatula_12s.jpg
+spatula	spatula	kitchen_tools	kitchen_tools/spatula/spatula_13s.jpg
+spoon	spoon	kitchen_tools	kitchen_tools/spoon/spoon_02s.jpg
+spoon	spoon	kitchen_tools	kitchen_tools/spoon/spoon_04s.jpg
+spoon	spoon	kitchen_tools	kitchen_tools/spoon/spoon_05n.jpg
+spoon	spoon	kitchen_tools	kitchen_tools/spoon/spoon_06s.jpg
+spoon	spoon	kitchen_tools	kitchen_tools/spoon/spoon_08s.jpg
+spoon	spoon	kitchen_tools	kitchen_tools/spoon/spoon_10s.jpg
+measuring cup	measuring_cup	kitchen_tools	kitchen_tools/measuring_cup/measuring_cup_01b.jpg
+measuring cup	measuring_cup	kitchen_tools	kitchen_tools/measuring_cup/measuring_cup_02s.jpg
+measuring cup	measuring_cup	kitchen_tools	kitchen_tools/measuring_cup/measuring_cup_03s.jpg
+measuring cup	measuring_cup	kitchen_tools	kitchen_tools/measuring_cup/measuring_cup_04s.jpg
+measuring cup	measuring_cup	kitchen_tools	kitchen_tools/measuring_cup/measuring_cup_08s.jpg
+measuring cup	measuring_cup	kitchen_tools	kitchen_tools/measuring_cup/measuring_cup_10s.jpg
+can opener	can_opener	kitchen_tools	kitchen_tools/can_opener/can_opener_01b.jpg
+can opener	can_opener	kitchen_tools	kitchen_tools/can_opener/can_opener_03s.jpg
+can opener	can_opener	kitchen_tools	kitchen_tools/can_opener/can_opener_04s.jpg
+can opener	can_opener	kitchen_tools	kitchen_tools/can_opener/can_opener_07s.jpg
+can opener	can_opener	kitchen_tools	kitchen_tools/can_opener/can_opener_09s.jpg
+can opener	can_opener	kitchen_tools	kitchen_tools/can_opener/can_opener_11s.jpg
+rolling pin	rolling_pin	kitchen_tools	kitchen_tools/rolling_pin/rolling_pin_02s.jpg
+rolling pin	rolling_pin	kitchen_tools	kitchen_tools/rolling_pin/rolling_pin_03s.jpg
+rolling pin	rolling_pin	kitchen_tools	kitchen_tools/rolling_pin/rolling_pin_04s.jpg
+rolling pin	rolling_pin	kitchen_tools	kitchen_tools/rolling_pin/rolling_pin_05s.jpg
+rolling pin	rolling_pin	kitchen_tools	kitchen_tools/rolling_pin/rolling_pin_09s.jpg
+rolling pin	rolling_pin	kitchen_tools	kitchen_tools/rolling_pin/rolling_pin_10s.jpg
+strainer	strainer	kitchen_tools	kitchen_tools/strainer/strainer_02s.jpg
+strainer	strainer	kitchen_tools	kitchen_tools/strainer/strainer_03s.jpg
+strainer	strainer	kitchen_tools	kitchen_tools/strainer/strainer_04s.jpg
+strainer	strainer	kitchen_tools	kitchen_tools/strainer/strainer_08s.jpg
+strainer	strainer	kitchen_tools	kitchen_tools/strainer/strainer_09s.jpg
+strainer	strainer	kitchen_tools	kitchen_tools/strainer/strainer_12s.jpg
+peeler	peeler	kitchen_tools	kitchen_tools/peeler/peeler_02s.jpg
+peeler	peeler	kitchen_tools	kitchen_tools/peeler/peeler_04s.jpg
+peeler	peeler	kitchen_tools	kitchen_tools/peeler/peeler_07s.jpg
+peeler	peeler	kitchen_tools	kitchen_tools/peeler/peeler_08s.jpg
+peeler	peeler	kitchen_tools	kitchen_tools/peeler/peeler_11s.jpg
+peeler	peeler	kitchen_tools	kitchen_tools/peeler/peeler_12s.jpg
+tongs	tongs	kitchen_tools	kitchen_tools/tongs/tongs_02s.jpg
+tongs	tongs	kitchen_tools	kitchen_tools/tongs/tongs_03s.jpg
+tongs	tongs	kitchen_tools	kitchen_tools/tongs/tongs_05s.jpg
+tongs	tongs	kitchen_tools	kitchen_tools/tongs/tongs_08s.jpg
+tongs	tongs	kitchen_tools	kitchen_tools/tongs/tongs_11s.jpg
+tongs	tongs	kitchen_tools	kitchen_tools/tongs/tongs_12s.jpg
+grater	grater	kitchen_tools	kitchen_tools/grater/grater_01b.jpg
+grater	grater	kitchen_tools	kitchen_tools/grater/grater_02s.jpg
+grater	grater	kitchen_tools	kitchen_tools/grater/grater_03s.jpg
+grater	grater	kitchen_tools	kitchen_tools/grater/grater_04s.jpg
+grater	grater	kitchen_tools	kitchen_tools/grater/grater_05s.jpg
+grater	grater	kitchen_tools	kitchen_tools/grater/grater_07s.jpg
+ladle	ladle	kitchen_tools	kitchen_tools/ladle/ladle_02s.jpg
+ladle	ladle	kitchen_tools	kitchen_tools/ladle/ladle_03s.jpg
+ladle	ladle	kitchen_tools	kitchen_tools/ladle/ladle_07s.jpg
+ladle	ladle	kitchen_tools	kitchen_tools/ladle/ladle_08s.jpg
+ladle	ladle	kitchen_tools	kitchen_tools/ladle/ladle_09s.jpg
+ladle	ladle	kitchen_tools	kitchen_tools/ladle/ladle_11s.jpg
+bottle opener	bottle_opener	kitchen_tools	kitchen_tools/bottle_opener/bottle_opener_01b.jpg
+bottle opener	bottle_opener	kitchen_tools	kitchen_tools/bottle_opener/bottle_opener_08s.jpg
+bottle opener	bottle_opener	kitchen_tools	kitchen_tools/bottle_opener/bottle_opener_09s.jpg
+bottle opener	bottle_opener	kitchen_tools	kitchen_tools/bottle_opener/bottle_opener_11s.jpg
+bottle opener	bottle_opener	kitchen_tools	kitchen_tools/bottle_opener/bottle_opener_12s.jpg
+bottle opener	bottle_opener	kitchen_tools	kitchen_tools/bottle_opener/bottle_opener_13s.jpg
+kettle	kettle	kitchen_tools	kitchen_tools/kettle/kettle_06s.jpg
+kettle	kettle	kitchen_tools	kitchen_tools/kettle/kettle_07s.jpg
+kettle	kettle	kitchen_tools	kitchen_tools/kettle/kettle_08s.jpg
+kettle	kettle	kitchen_tools	kitchen_tools/kettle/kettle_11s.jpg
+kettle	kettle	kitchen_tools	kitchen_tools/kettle/kettle_12s.jpg
+kettle	kettle	kitchen_tools	kitchen_tools/kettle/kettle_13n.jpg
+eggbeater	eggbeater	kitchen_tools	kitchen_tools/eggbeater/eggbeater_02s.jpg
+eggbeater	eggbeater	kitchen_tools	kitchen_tools/eggbeater/eggbeater_06s.jpg
+eggbeater	eggbeater	kitchen_tools	kitchen_tools/eggbeater/eggbeater_07s.jpg
+eggbeater	eggbeater	kitchen_tools	kitchen_tools/eggbeater/eggbeater_11s.jpg
+eggbeater	eggbeater	kitchen_tools	kitchen_tools/eggbeater/eggbeater_13s.jpg
+eggbeater	eggbeater	kitchen_tools	kitchen_tools/eggbeater/eggbeater_17s.jpg
+scoop	scoop	kitchen_tools	kitchen_tools/scoop/scoop_01b.jpg
+scoop	scoop	kitchen_tools	kitchen_tools/scoop/scoop_02s.jpg
+scoop	scoop	kitchen_tools	kitchen_tools/scoop/scoop_03s.jpg
+scoop	scoop	kitchen_tools	kitchen_tools/scoop/scoop_05s.jpg
+scoop	scoop	kitchen_tools	kitchen_tools/scoop/scoop_06s.jpg
+scoop	scoop	kitchen_tools	kitchen_tools/scoop/scoop_09s.jpg
+hammer	hammer	hardware_tools	hardware_tools/hammer/hammer_05n.jpg
+hammer	hammer	hardware_tools	hardware_tools/hammer/hammer_07s.jpg
+hammer	hammer	hardware_tools	hardware_tools/hammer/hammer_08s.jpg
+hammer	hammer	hardware_tools	hardware_tools/hammer/hammer_09s.jpg
+hammer	hammer	hardware_tools	hardware_tools/hammer/hammer_10s.jpg
+hammer	hammer	hardware_tools	hardware_tools/hammer/hammer_12s.jpg
+screwdriver	screwdriver	hardware_tools	hardware_tools/screwdriver/screwdriver_02s.jpg
+screwdriver	screwdriver	hardware_tools	hardware_tools/screwdriver/screwdriver_03s.jpg
+screwdriver	screwdriver	hardware_tools	hardware_tools/screwdriver/screwdriver_04s.jpg
+screwdriver	screwdriver	hardware_tools	hardware_tools/screwdriver/screwdriver_07s.jpg
+screwdriver	screwdriver	hardware_tools	hardware_tools/screwdriver/screwdriver_08s.jpg
+screwdriver	screwdriver	hardware_tools	hardware_tools/screwdriver/screwdriver_09s.jpg
+drill	drill	hardware_tools	hardware_tools/drill/drill_01b.jpg
+drill	drill	hardware_tools	hardware_tools/drill/drill_02s.jpg
+drill	drill	hardware_tools	hardware_tools/drill/drill_04s.jpg
+drill	drill	hardware_tools	hardware_tools/drill/drill_09s.jpg
+drill	drill	hardware_tools	hardware_tools/drill/drill_10s.jpg
+drill	drill	hardware_tools	hardware_tools/drill/drill_11s.jpg
+saw	saw	hardware_tools	hardware_tools/saw/saw_03s.jpg
+saw	saw	hardware_tools	hardware_tools/saw/saw_06s.jpg
+saw	saw	hardware_tools	hardware_tools/saw/saw_07s.jpg
+saw	saw	hardware_tools	hardware_tools/saw/saw_08s.jpg
+saw	saw	hardware_tools	hardware_tools/saw/saw_09s.jpg
+saw	saw	hardware_tools	hardware_tools/saw/saw_13s.jpg
+tape measure	tape_measure	hardware_tools	hardware_tools/tape_measure/tape_measure_01b.jpg
+tape measure	tape_measure	hardware_tools	hardware_tools/tape_measure/tape_measure_03s.jpg
+tape measure	tape_measure	hardware_tools	hardware_tools/tape_measure/tape_measure_06s.jpg
+tape measure	tape_measure	hardware_tools	hardware_tools/tape_measure/tape_measure_07s.jpg
+tape measure	tape_measure	hardware_tools	hardware_tools/tape_measure/tape_measure_09s.jpg
+tape measure	tape_measure	hardware_tools	hardware_tools/tape_measure/tape_measure_12s.jpg
+sledgehammer	sledgehammer	hardware_tools	hardware_tools/sledgehammer/sledgehammer_02s.jpg
+sledgehammer	sledgehammer	hardware_tools	hardware_tools/sledgehammer/sledgehammer_03s.jpg
+sledgehammer	sledgehammer	hardware_tools	hardware_tools/sledgehammer/sledgehammer_04s.jpg
+sledgehammer	sledgehammer	hardware_tools	hardware_tools/sledgehammer/sledgehammer_06s.jpg
+sledgehammer	sledgehammer	hardware_tools	hardware_tools/sledgehammer/sledgehammer_11s.jpg
+sledgehammer	sledgehammer	hardware_tools	hardware_tools/sledgehammer/sledgehammer_12s.jpg
+crowbar	crowbar	hardware_tools	hardware_tools/crowbar/crowbar_01b.jpg
+crowbar	crowbar	hardware_tools	hardware_tools/crowbar/crowbar_02s.jpg
+crowbar	crowbar	hardware_tools	hardware_tools/crowbar/crowbar_08s.jpg
+crowbar	crowbar	hardware_tools	hardware_tools/crowbar/crowbar_09s.jpg
+crowbar	crowbar	hardware_tools	hardware_tools/crowbar/crowbar_10s.jpg
+crowbar	crowbar	hardware_tools	hardware_tools/crowbar/crowbar_11s.jpg
+axe	axe	hardware_tools	hardware_tools/axe/axe_03n.jpg
+axe	axe	hardware_tools	hardware_tools/axe/axe_04n.jpg
+axe	axe	hardware_tools	hardware_tools/axe/axe_05n.jpg
+axe	axe	hardware_tools	hardware_tools/axe/axe_09n.jpg
+axe	axe	hardware_tools	hardware_tools/axe/axe_10n.jpg
+axe	axe	hardware_tools	hardware_tools/axe/axe_13n.jpg
+chainsaw	chainsaw	hardware_tools	hardware_tools/chainsaw/chainsaw_01b.jpg
+chainsaw	chainsaw	hardware_tools	hardware_tools/chainsaw/chainsaw_04s.jpg
+chainsaw	chainsaw	hardware_tools	hardware_tools/chainsaw/chainsaw_08s.jpg
+chainsaw	chainsaw	hardware_tools	hardware_tools/chainsaw/chainsaw_12s.jpg
+chainsaw	chainsaw	hardware_tools	hardware_tools/chainsaw/chainsaw_13s.jpg
+chainsaw	chainsaw	hardware_tools	hardware_tools/chainsaw/chainsaw_16s.jpg
+shovel	shovel	hardware_tools	hardware_tools/shovel/shovel_01b.jpg
+shovel	shovel	hardware_tools	hardware_tools/shovel/shovel_02n.jpg
+shovel	shovel	hardware_tools	hardware_tools/shovel/shovel_03n.jpg
+shovel	shovel	hardware_tools	hardware_tools/shovel/shovel_06s.jpg
+shovel	shovel	hardware_tools	hardware_tools/shovel/shovel_08n.jpg
+shovel	shovel	hardware_tools	hardware_tools/shovel/shovel_09s.jpg
+rake	rake	hardware_tools	hardware_tools/rake/rake_01b.jpg
+rake	rake	hardware_tools	hardware_tools/rake/rake_02s.jpg
+rake	rake	hardware_tools	hardware_tools/rake/rake_04s.jpg
+rake	rake	hardware_tools	hardware_tools/rake/rake_09s.jpg
+rake	rake	hardware_tools	hardware_tools/rake/rake_10s.jpg
+rake	rake	hardware_tools	hardware_tools/rake/rake_11s.jpg
+pocketknife	pocketknife	hardware_tools	hardware_tools/pocketknife/pocketknife_05s.jpg
+pocketknife	pocketknife	hardware_tools	hardware_tools/pocketknife/pocketknife_08s.jpg
+pocketknife	pocketknife	hardware_tools	hardware_tools/pocketknife/pocketknife_10s.jpg
+pocketknife	pocketknife	hardware_tools	hardware_tools/pocketknife/pocketknife_11s.jpg
+pocketknife	pocketknife	hardware_tools	hardware_tools/pocketknife/pocketknife_12s.jpg
+pocketknife	pocketknife	hardware_tools	hardware_tools/pocketknife/pocketknife_14s.jpg
+mallet	mallet	hardware_tools	hardware_tools/mallet/mallet_01b.jpg
+mallet	mallet	hardware_tools	hardware_tools/mallet/mallet_03s.jpg
+mallet	mallet	hardware_tools	hardware_tools/mallet/mallet_06s.jpg
+mallet	mallet	hardware_tools	hardware_tools/mallet/mallet_08s.jpg
+mallet	mallet	hardware_tools	hardware_tools/mallet/mallet_13s.jpg
+mallet	mallet	hardware_tools	hardware_tools/mallet/mallet_16s.jpg
+wire cutters	wire_cutters	hardware_tools	hardware_tools/wire_cutters/wire_cutters_01b.jpg
+wire cutters	wire_cutters	hardware_tools	hardware_tools/wire_cutters/wire_cutters_03s.jpg
+wire cutters	wire_cutters	hardware_tools	hardware_tools/wire_cutters/wire_cutters_04s.jpg
+wire cutters	wire_cutters	hardware_tools	hardware_tools/wire_cutters/wire_cutters_07s.jpg
+wire cutters	wire_cutters	hardware_tools	hardware_tools/wire_cutters/wire_cutters_08s.jpg
+wire cutters	wire_cutters	hardware_tools	hardware_tools/wire_cutters/wire_cutters_10s.jpg
+hoe	hoe	hardware_tools	hardware_tools/hoe/hoe_02s.jpg
+hoe	hoe	hardware_tools	hardware_tools/hoe/hoe_05s.jpg
+hoe	hoe	hardware_tools	hardware_tools/hoe/hoe_06s.jpg
+hoe	hoe	hardware_tools	hardware_tools/hoe/hoe_10s.jpg
+hoe	hoe	hardware_tools	hardware_tools/hoe/hoe_12s.jpg
+hoe	hoe	hardware_tools	hardware_tools/hoe/hoe_13s.jpg
+car	car	vehicles	vehicles/car/car_01b.jpg
+car	car	vehicles	vehicles/car/car_02s.jpg
+car	car	vehicles	vehicles/car/car_04s.jpg
+car	car	vehicles	vehicles/car/car_06s.jpg
+car	car	vehicles	vehicles/car/car_07s.jpg
+car	car	vehicles	vehicles/car/car_11s.jpg
+truck	truck	vehicles	vehicles/truck/truck_02s.jpg
+truck	truck	vehicles	vehicles/truck/truck_03s.jpg
+truck	truck	vehicles	vehicles/truck/truck_05s.jpg
+truck	truck	vehicles	vehicles/truck/truck_06s.jpg
+truck	truck	vehicles	vehicles/truck/truck_08s.jpg
+truck	truck	vehicles	vehicles/truck/truck_09n.jpg
+minivan	minivan	vehicles	vehicles/minivan/minivan_01b.jpg
+minivan	minivan	vehicles	vehicles/minivan/minivan_05s.jpg
+minivan	minivan	vehicles	vehicles/minivan/minivan_13s.jpg
+minivan	minivan	vehicles	vehicles/minivan/minivan_16s.jpg
+minivan	minivan	vehicles	vehicles/minivan/minivan_17s.jpg
+minivan	minivan	vehicles	vehicles/minivan/minivan_18s.jpg
+van	van	vehicles	vehicles/van/van_02s.jpg
+van	van	vehicles	vehicles/van/van_03s.jpg
+van	van	vehicles	vehicles/van/van_08s.jpg
+van	van	vehicles	vehicles/van/van_10s.jpg
+van	van	vehicles	vehicles/van/van_11s.jpg
+van	van	vehicles	vehicles/van/van_12s.jpg
+bus	bus	vehicles	vehicles/bus/bus_01b.jpg
+bus	bus	vehicles	vehicles/bus/bus_04n.jpg
+bus	bus	vehicles	vehicles/bus/bus_05n.jpg
+bus	bus	vehicles	vehicles/bus/bus_06n.jpg
+bus	bus	vehicles	vehicles/bus/bus_11n.jpg
+bus	bus	vehicles	vehicles/bus/bus_12n.jpg
+station wagon	station_wagon	vehicles	vehicles/station_wagon/station_wagon_01b.jpg
+station wagon	station_wagon	vehicles	vehicles/station_wagon/station_wagon_04s.jpg
+station wagon	station_wagon	vehicles	vehicles/station_wagon/station_wagon_05s.jpg
+station wagon	station_wagon	vehicles	vehicles/station_wagon/station_wagon_07s.jpg
+station wagon	station_wagon	vehicles	vehicles/station_wagon/station_wagon_08s.jpg
+station wagon	station_wagon	vehicles	vehicles/station_wagon/station_wagon_10s.jpg
+taxi	taxi	vehicles	vehicles/taxi/taxi_01s.jpg
+taxi	taxi	vehicles	vehicles/taxi/taxi_03s.jpg
+taxi	taxi	vehicles	vehicles/taxi/taxi_05s.jpg
+taxi	taxi	vehicles	vehicles/taxi/taxi_07s.jpg
+taxi	taxi	vehicles	vehicles/taxi/taxi_08s.jpg
+taxi	taxi	vehicles	vehicles/taxi/taxi_10s.jpg
+jeep	jeep	vehicles	vehicles/jeep/jeep_04s.jpg
+jeep	jeep	vehicles	vehicles/jeep/jeep_07s.jpg
+jeep	jeep	vehicles	vehicles/jeep/jeep_08s.jpg
+jeep	jeep	vehicles	vehicles/jeep/jeep_10s.jpg
+jeep	jeep	vehicles	vehicles/jeep/jeep_12s.jpg
+jeep	jeep	vehicles	vehicles/jeep/jeep_15s.jpg
+motorcycle	motorcycle	vehicles	vehicles/motorcycle/motorcycle_02s.jpg
+motorcycle	motorcycle	vehicles	vehicles/motorcycle/motorcycle_06s.jpg
+motorcycle	motorcycle	vehicles	vehicles/motorcycle/motorcycle_09s.jpg
+motorcycle	motorcycle	vehicles	vehicles/motorcycle/motorcycle_12s.jpg
+motorcycle	motorcycle	vehicles	vehicles/motorcycle/motorcycle_13s.jpg
+motorcycle	motorcycle	vehicles	vehicles/motorcycle/motorcycle_15n.jpg
+police car	police_car	vehicles	vehicles/police_car/police_car_05s.jpg
+police car	police_car	vehicles	vehicles/police_car/police_car_06s.jpg
+police car	police_car	vehicles	vehicles/police_car/police_car_13s.jpg
+police car	police_car	vehicles	vehicles/police_car/police_car_22s.jpg
+police car	police_car	vehicles	vehicles/police_car/police_car_23s.jpg
+police car	police_car	vehicles	vehicles/police_car/police_car_28s.jpg
+school bus	school_bus	vehicles	vehicles/school_bus/school_bus_01b.jpg
+school bus	school_bus	vehicles	vehicles/school_bus/school_bus_02s.jpg
+school bus	school_bus	vehicles	vehicles/school_bus/school_bus_06s.jpg
+school bus	school_bus	vehicles	vehicles/school_bus/school_bus_07s.jpg
+school bus	school_bus	vehicles	vehicles/school_bus/school_bus_09s.jpg
+school bus	school_bus	vehicles	vehicles/school_bus/school_bus_11s.jpg
+firetruck	firetruck	vehicles	vehicles/firetruck/firetruck_02s.jpg
+firetruck	firetruck	vehicles	vehicles/firetruck/firetruck_03s.jpg
+firetruck	firetruck	vehicles	vehicles/firetruck/firetruck_04s.jpg
+firetruck	firetruck	vehicles	vehicles/firetruck/firetruck_05s.jpg
+firetruck	firetruck	vehicles	vehicles/firetruck/firetruck_06s.jpg
+firetruck	firetruck	vehicles	vehicles/firetruck/firetruck_08s.jpg
+limousine	limousine	vehicles	vehicles/limousine/limousine_02s.jpg
+limousine	limousine	vehicles	vehicles/limousine/limousine_03s.jpg
+limousine	limousine	vehicles	vehicles/limousine/limousine_04s.jpg
+limousine	limousine	vehicles	vehicles/limousine/limousine_06s.jpg
+limousine	limousine	vehicles	vehicles/limousine/limousine_07s.jpg
+limousine	limousine	vehicles	vehicles/limousine/limousine_13s.jpg
+ambulance	ambulance	vehicles	vehicles/ambulance/ambulance_02s.jpg
+ambulance	ambulance	vehicles	vehicles/ambulance/ambulance_03s.jpg
+ambulance	ambulance	vehicles	vehicles/ambulance/ambulance_04s.jpg
+ambulance	ambulance	vehicles	vehicles/ambulance/ambulance_07s.jpg
+ambulance	ambulance	vehicles	vehicles/ambulance/ambulance_09s.jpg
+ambulance	ambulance	vehicles	vehicles/ambulance/ambulance_12s.jpg
+garbage truck	garbage_truck	vehicles	vehicles/garbage_truck/garbage_truck_01b.jpg
+garbage truck	garbage_truck	vehicles	vehicles/garbage_truck/garbage_truck_02s.jpg
+garbage truck	garbage_truck	vehicles	vehicles/garbage_truck/garbage_truck_07s.jpg
+garbage truck	garbage_truck	vehicles	vehicles/garbage_truck/garbage_truck_12s.jpg
+garbage truck	garbage_truck	vehicles	vehicles/garbage_truck/garbage_truck_14s.jpg
+garbage truck	garbage_truck	vehicles	vehicles/garbage_truck/garbage_truck_15s.jpg
+guitar	guitar	musical_instruments	musical_instruments/guitar/guitar_01b.jpg
+guitar	guitar	musical_instruments	musical_instruments/guitar/guitar_04s.jpg
+guitar	guitar	musical_instruments	musical_instruments/guitar/guitar_06s.jpg
+guitar	guitar	musical_instruments	musical_instruments/guitar/guitar_09n.jpg
+guitar	guitar	musical_instruments	musical_instruments/guitar/guitar_11s.jpg
+guitar	guitar	musical_instruments	musical_instruments/guitar/guitar_17n.jpg
+piano	piano	musical_instruments	musical_instruments/piano/piano_01b.jpg
+piano	piano	musical_instruments	musical_instruments/piano/piano_04n.jpg
+piano	piano	musical_instruments	musical_instruments/piano/piano_05n.jpg
+piano	piano	musical_instruments	musical_instruments/piano/piano_08n.jpg
+piano	piano	musical_instruments	musical_instruments/piano/piano_09n.jpg
+piano	piano	musical_instruments	musical_instruments/piano/piano_12n.jpg
+violin	violin	musical_instruments	musical_instruments/violin/violin_06s.jpg
+violin	violin	musical_instruments	musical_instruments/violin/violin_07n.jpg
+violin	violin	musical_instruments	musical_instruments/violin/violin_08s.jpg
+violin	violin	musical_instruments	musical_instruments/violin/violin_11s.jpg
+violin	violin	musical_instruments	musical_instruments/violin/violin_12n.jpg
+violin	violin	musical_instruments	musical_instruments/violin/violin_13s.jpg
+trumpet	trumpet	musical_instruments	musical_instruments/trumpet/trumpet_01s.jpg
+trumpet	trumpet	musical_instruments	musical_instruments/trumpet/trumpet_02s.jpg
+trumpet	trumpet	musical_instruments	musical_instruments/trumpet/trumpet_06s.jpg
+trumpet	trumpet	musical_instruments	musical_instruments/trumpet/trumpet_08s.jpg
+trumpet	trumpet	musical_instruments	musical_instruments/trumpet/trumpet_09s.jpg
+trumpet	trumpet	musical_instruments	musical_instruments/trumpet/trumpet_11s.jpg
+drum	drum	musical_instruments	musical_instruments/drum/drum_02s.jpg
+drum	drum	musical_instruments	musical_instruments/drum/drum_03n.jpg
+drum	drum	musical_instruments	musical_instruments/drum/drum_04s.jpg
+drum	drum	musical_instruments	musical_instruments/drum/drum_06s.jpg
+drum	drum	musical_instruments	musical_instruments/drum/drum_07s.jpg
+drum	drum	musical_instruments	musical_instruments/drum/drum_10n.jpg
+flute	flute	musical_instruments	musical_instruments/flute/flute_03s.jpg
+flute	flute	musical_instruments	musical_instruments/flute/flute_04s.jpg
+flute	flute	musical_instruments	musical_instruments/flute/flute_06s.jpg
+flute	flute	musical_instruments	musical_instruments/flute/flute_07s.jpg
+flute	flute	musical_instruments	musical_instruments/flute/flute_08s.jpg
+flute	flute	musical_instruments	musical_instruments/flute/flute_10s.jpg
+saxophone	saxophone	musical_instruments	musical_instruments/saxophone/saxophone_06s.jpg
+saxophone	saxophone	musical_instruments	musical_instruments/saxophone/saxophone_07s.jpg
+saxophone	saxophone	musical_instruments	musical_instruments/saxophone/saxophone_08s.jpg
+saxophone	saxophone	musical_instruments	musical_instruments/saxophone/saxophone_09s.jpg
+saxophone	saxophone	musical_instruments	musical_instruments/saxophone/saxophone_11s.jpg
+saxophone	saxophone	musical_instruments	musical_instruments/saxophone/saxophone_12s.jpg
+trombone	trombone	musical_instruments	musical_instruments/trombone/trombone_01s.jpg
+trombone	trombone	musical_instruments	musical_instruments/trombone/trombone_02s.jpg
+trombone	trombone	musical_instruments	musical_instruments/trombone/trombone_06s.jpg
+trombone	trombone	musical_instruments	musical_instruments/trombone/trombone_07s.jpg
+trombone	trombone	musical_instruments	musical_instruments/trombone/trombone_13s.jpg
+trombone	trombone	musical_instruments	musical_instruments/trombone/trombone_14s.jpg
+harmonica	harmonica	musical_instruments	musical_instruments/harmonica/harmonica_02s.jpg
+harmonica	harmonica	musical_instruments	musical_instruments/harmonica/harmonica_09s.jpg
+harmonica	harmonica	musical_instruments	musical_instruments/harmonica/harmonica_10s.jpg
+harmonica	harmonica	musical_instruments	musical_instruments/harmonica/harmonica_13s.jpg
+harmonica	harmonica	musical_instruments	musical_instruments/harmonica/harmonica_14s.jpg
+harmonica	harmonica	musical_instruments	musical_instruments/harmonica/harmonica_17s.jpg
+tuba	tuba	musical_instruments	musical_instruments/tuba/tuba_01b.jpg
+tuba	tuba	musical_instruments	musical_instruments/tuba/tuba_03s.jpg
+tuba	tuba	musical_instruments	musical_instruments/tuba/tuba_07s.jpg
+tuba	tuba	musical_instruments	musical_instruments/tuba/tuba_10s.jpg
+tuba	tuba	musical_instruments	musical_instruments/tuba/tuba_12s.jpg
+tuba	tuba	musical_instruments	musical_instruments/tuba/tuba_13s.jpg
+banjo	banjo	musical_instruments	musical_instruments/banjo/banjo_02s.jpg
+banjo	banjo	musical_instruments	musical_instruments/banjo/banjo_03s.jpg
+banjo	banjo	musical_instruments	musical_instruments/banjo/banjo_04s.jpg
+banjo	banjo	musical_instruments	musical_instruments/banjo/banjo_09s.jpg
+banjo	banjo	musical_instruments	musical_instruments/banjo/banjo_10s.jpg
+banjo	banjo	musical_instruments	musical_instruments/banjo/banjo_11s.jpg
+cello	cello	musical_instruments	musical_instruments/cello/cello_05s.jpg
+cello	cello	musical_instruments	musical_instruments/cello/cello_06s.jpg
+cello	cello	musical_instruments	musical_instruments/cello/cello_08s.jpg
+cello	cello	musical_instruments	musical_instruments/cello/cello_11s.jpg
+cello	cello	musical_instruments	musical_instruments/cello/cello_12s.jpg
+cello	cello	musical_instruments	musical_instruments/cello/cello_13s.jpg
+tambourine	tambourine	musical_instruments	musical_instruments/tambourine/tambourine_01b.jpg
+tambourine	tambourine	musical_instruments	musical_instruments/tambourine/tambourine_03s.jpg
+tambourine	tambourine	musical_instruments	musical_instruments/tambourine/tambourine_05s.jpg
+tambourine	tambourine	musical_instruments	musical_instruments/tambourine/tambourine_06s.jpg
+tambourine	tambourine	musical_instruments	musical_instruments/tambourine/tambourine_08s.jpg
+tambourine	tambourine	musical_instruments	musical_instruments/tambourine/tambourine_14s.jpg
+accordion	accordion	musical_instruments	musical_instruments/accordion/accordion_02s.jpg
+accordion	accordion	musical_instruments	musical_instruments/accordion/accordion_03s.jpg
+accordion	accordion	musical_instruments	musical_instruments/accordion/accordion_04s.jpg
+accordion	accordion	musical_instruments	musical_instruments/accordion/accordion_09s.jpg
+accordion	accordion	musical_instruments	musical_instruments/accordion/accordion_11s.jpg
+accordion	accordion	musical_instruments	musical_instruments/accordion/accordion_13s.jpg
+harp	harp	musical_instruments	musical_instruments/harp/harp_03s.jpg
+harp	harp	musical_instruments	musical_instruments/harp/harp_04s.jpg
+harp	harp	musical_instruments	musical_instruments/harp/harp_06s.jpg
+harp	harp	musical_instruments	musical_instruments/harp/harp_09s.jpg
+harp	harp	musical_instruments	musical_instruments/harp/harp_10s.jpg
+harp	harp	musical_instruments	musical_instruments/harp/harp_12s.jpg
+laptop	laptop	electronic_devices	electronic_devices/laptop/laptop_05s.jpg
+laptop	laptop	electronic_devices	electronic_devices/laptop/laptop_07s.jpg
+laptop	laptop	electronic_devices	electronic_devices/laptop/laptop_08s.jpg
+laptop	laptop	electronic_devices	electronic_devices/laptop/laptop_09s.jpg
+laptop	laptop	electronic_devices	electronic_devices/laptop/laptop_10s.jpg
+laptop	laptop	electronic_devices	electronic_devices/laptop/laptop_12s.jpg
+tablet	tablet	electronic_devices	electronic_devices/tablet/tablet_01b.jpg
+tablet	tablet	electronic_devices	electronic_devices/tablet/tablet_03s.jpg
+tablet	tablet	electronic_devices	electronic_devices/tablet/tablet_04s.jpg
+tablet	tablet	electronic_devices	electronic_devices/tablet/tablet_05s.jpg
+tablet	tablet	electronic_devices	electronic_devices/tablet/tablet_09s.jpg
+tablet	tablet	electronic_devices	electronic_devices/tablet/tablet_12s.jpg
+television	television	electronic_devices	electronic_devices/television/television_02n.jpg
+television	television	electronic_devices	electronic_devices/television/television_04s.jpg
+television	television	electronic_devices	electronic_devices/television/television_06s.jpg
+television	television	electronic_devices	electronic_devices/television/television_08s.jpg
+television	television	electronic_devices	electronic_devices/television/television_12s.jpg
+television	television	electronic_devices	electronic_devices/television/television_13s.jpg
+computer screen	computer_screen	electronic_devices	electronic_devices/computer_screen/computer_screen_01b.jpg
+computer screen	computer_screen	electronic_devices	electronic_devices/computer_screen/computer_screen_09s.jpg
+computer screen	computer_screen	electronic_devices	electronic_devices/computer_screen/computer_screen_12s.jpg
+computer screen	computer_screen	electronic_devices	electronic_devices/computer_screen/computer_screen_14s.jpg
+computer screen	computer_screen	electronic_devices	electronic_devices/computer_screen/computer_screen_15s.jpg
+computer screen	computer_screen	electronic_devices	electronic_devices/computer_screen/computer_screen_16s.jpg
+printer	printer	electronic_devices	electronic_devices/printer/printer_04s.jpg
+printer	printer	electronic_devices	electronic_devices/printer/printer_05s.jpg
+printer	printer	electronic_devices	electronic_devices/printer/printer_07s.jpg
+printer	printer	electronic_devices	electronic_devices/printer/printer_08s.jpg
+printer	printer	electronic_devices	electronic_devices/printer/printer_11s.jpg
+printer	printer	electronic_devices	electronic_devices/printer/printer_12s.jpg
+webcam	webcam	electronic_devices	electronic_devices/webcam/webcam_05s.jpg
+webcam	webcam	electronic_devices	electronic_devices/webcam/webcam_06s.jpg
+webcam	webcam	electronic_devices	electronic_devices/webcam/webcam_09s.jpg
+webcam	webcam	electronic_devices	electronic_devices/webcam/webcam_10s.jpg
+webcam	webcam	electronic_devices	electronic_devices/webcam/webcam_12s.jpg
+webcam	webcam	electronic_devices	electronic_devices/webcam/webcam_13s.jpg
+stereo	stereo	electronic_devices	electronic_devices/stereo/stereo_02s.jpg
+stereo	stereo	electronic_devices	electronic_devices/stereo/stereo_03s.jpg
+stereo	stereo	electronic_devices	electronic_devices/stereo/stereo_04s.jpg
+stereo	stereo	electronic_devices	electronic_devices/stereo/stereo_06s.jpg
+stereo	stereo	electronic_devices	electronic_devices/stereo/stereo_09s.jpg
+stereo	stereo	electronic_devices	electronic_devices/stereo/stereo_11s.jpg
+radio	radio	electronic_devices	electronic_devices/radio/radio_01b.jpg
+radio	radio	electronic_devices	electronic_devices/radio/radio_03s.jpg
+radio	radio	electronic_devices	electronic_devices/radio/radio_05s.jpg
+radio	radio	electronic_devices	electronic_devices/radio/radio_09s.jpg
+radio	radio	electronic_devices	electronic_devices/radio/radio_12s.jpg
+radio	radio	electronic_devices	electronic_devices/radio/radio_15s.jpg
+cd player	cd_player	electronic_devices	electronic_devices/cd_player/cd_player_03s.jpg
+cd player	cd_player	electronic_devices	electronic_devices/cd_player/cd_player_04s.jpg
+cd player	cd_player	electronic_devices	electronic_devices/cd_player/cd_player_05s.jpg
+cd player	cd_player	electronic_devices	electronic_devices/cd_player/cd_player_06s.jpg
+cd player	cd_player	electronic_devices	electronic_devices/cd_player/cd_player_07s.jpg
+cd player	cd_player	electronic_devices	electronic_devices/cd_player/cd_player_09s.jpg
+copier	copier	electronic_devices	electronic_devices/copier/copier_03s.jpg
+copier	copier	electronic_devices	electronic_devices/copier/copier_04n.jpg
+copier	copier	electronic_devices	electronic_devices/copier/copier_07n.jpg
+copier	copier	electronic_devices	electronic_devices/copier/copier_08s.jpg
+copier	copier	electronic_devices	electronic_devices/copier/copier_11n.jpg
+copier	copier	electronic_devices	electronic_devices/copier/copier_14n.jpg
+modem	modem	electronic_devices	electronic_devices/modem/modem_01b.jpg
+modem	modem	electronic_devices	electronic_devices/modem/modem_02s.jpg
+modem	modem	electronic_devices	electronic_devices/modem/modem_04s.jpg
+modem	modem	electronic_devices	electronic_devices/modem/modem_08s.jpg
+modem	modem	electronic_devices	electronic_devices/modem/modem_09s.jpg
+modem	modem	electronic_devices	electronic_devices/modem/modem_10s.jpg
+remote control	remote_control	electronic_devices	electronic_devices/remote_control/remote_control_03s.jpg
+remote control	remote_control	electronic_devices	electronic_devices/remote_control/remote_control_04s.jpg
+remote control	remote_control	electronic_devices	electronic_devices/remote_control/remote_control_09s.jpg
+remote control	remote_control	electronic_devices	electronic_devices/remote_control/remote_control_10s.jpg
+remote control	remote_control	electronic_devices	electronic_devices/remote_control/remote_control_12s.jpg
+remote control	remote_control	electronic_devices	electronic_devices/remote_control/remote_control_13s.jpg
+router	router	electronic_devices	electronic_devices/router/router_02s.jpg
+router	router	electronic_devices	electronic_devices/router/router_05s.jpg
+router	router	electronic_devices	electronic_devices/router/router_08s.jpg
+router	router	electronic_devices	electronic_devices/router/router_09s.jpg
+router	router	electronic_devices	electronic_devices/router/router_13s.jpg
+router	router	electronic_devices	electronic_devices/router/router_14s.jpg
+scanner	scanner	electronic_devices	electronic_devices/scanner/scanner_01b.jpg
+scanner	scanner	electronic_devices	electronic_devices/scanner/scanner_02s.jpg
+scanner	scanner	electronic_devices	electronic_devices/scanner/scanner_03s.jpg
+scanner	scanner	electronic_devices	electronic_devices/scanner/scanner_04s.jpg
+scanner	scanner	electronic_devices	electronic_devices/scanner/scanner_07s.jpg
+scanner	scanner	electronic_devices	electronic_devices/scanner/scanner_11s.jpg
+lamp	lamp	electronic_devices	electronic_devices/lamp/lamp_01b.jpg
+lamp	lamp	electronic_devices	electronic_devices/lamp/lamp_02s.jpg
+lamp	lamp	electronic_devices	electronic_devices/lamp/lamp_04s.jpg
+lamp	lamp	electronic_devices	electronic_devices/lamp/lamp_05s.jpg
+lamp	lamp	electronic_devices	electronic_devices/lamp/lamp_09s.jpg
+lamp	lamp	electronic_devices	electronic_devices/lamp/lamp_10s.jpg
